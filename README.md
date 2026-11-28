@@ -11,5 +11,5 @@
 Run the following command in the VS Code terminal:
 
 ```bash
-python explore.py
+python main/explore.py
 ```
